@@ -167,13 +167,47 @@ textarea{width:100%;border:1px solid #cdbf98;border-radius:12px;padding:10px;fon
 #start .foot{grid-template-columns:1fr 1fr 1fr}#start .foot button{font-size:13px;padding:4px}
 @media(prefers-reduced-motion:reduce){#wijs{animation:none}}
 @media(orientation:landscape) and (max-height:430px){#snel{top:calc(max(10px,var(--st)) + 50px);left:auto;right:calc(max(12px,var(--sr)) + 190px)}}
+/* ---------- hoofdmenu, boerderijen en decor ---------- */
+#loading{background:linear-gradient(#7cc4ea,#d6eed8 62%,#93b852 62%);text-align:center;gap:10px}#loading b{font-size:46px;font-weight:900;letter-spacing:-1.5px;color:#fff4d2;text-shadow:0 3px 0 #6b3f17}#loading em{font-style:normal;color:#ffce61}
+#start.titel,#start.plekken{background:none}#start.plekken{background:#143a2ab8}
+#start .menu{min-height:100%;max-width:400px;margin:auto;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+#start.titel .logo{margin-top:clamp(6px,3vh,34px)}#start.titel h1{font-size:clamp(38px,12.4vw,60px);white-space:nowrap;text-shadow:0 1px 0 #6b3f17,0 2px 0 #6b3f17,0 4px 0 #6b3f17,2px 0 0 #6b3f17,-2px 0 0 #6b3f17,0 -2px 0 #6b3f17,0 8px 14px #0005}#start.titel .logo .ic{width:56px;height:56px;margin:0 -5px}
+#start .knoppen{display:grid;gap:10px}#start .play small{color:#5f3d08;font-size:13.5px;font-weight:750;margin-top:1px;overflow-wrap:anywhere}
+#start.titel .play{min-height:66px;padding:7px 14px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo button{min-height:52px;border:2px solid #fff8df;border-radius:18px;background:#fffae9;color:#23392d;font-size:14.5px;font-weight:850;box-shadow:0 3px 8px #17341f44;padding:4px 8px}.duo i{font-style:normal;margin-right:6px}
+.duo.vier{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.vier button{min-height:66px;padding:5px 1px;font-size:12px;letter-spacing:-.2px}.vier i{display:block;font-size:22px;line-height:1.2;margin:0 0 3px}
+#start .kop{display:flex;align-items:center;gap:12px}#start .kop h1{font-size:30px;letter-spacing:-.8px;text-shadow:0 2px 0 #6b3f17}.kop button{width:46px;height:46px;border:2px solid #fff8df;border-radius:17px;background:#fffae9;font:bold 28px/1 system-ui;color:#23392d;padding:0 0 4px}
+#start .plek{padding:12px}#start .plek.nu{box-shadow:0 0 0 3px #ffce61,0 6px 18px #0003}.pn{display:block;font-size:17px;font-weight:850;color:#23392d;overflow-wrap:anywhere;line-height:1.2}#start .plek .lvl{flex-shrink:0}
+.speel{width:100%;min-height:44px;margin-top:10px;border:0;border-radius:15px;background:var(--green);color:#fff;font-weight:850;font-size:14.5px;box-shadow:0 2px #163e30}
+.wis{width:44px;height:44px;flex-shrink:0;border:1px solid #e6cdbd;border-radius:14px;background:#fbeadd;padding:0;display:grid;place-content:center}.wis svg{width:21px;height:21px;fill:none;stroke:#a23c22;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#start .plek.vrij{background:#fff9e92e;border:2px dashed #fff4d2b0;box-shadow:none;padding:4px}.nieuwBtn{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;border:0;background:none;color:#fff;text-align:left;padding:6px 10px;font-size:16px}.nieuwBtn span{width:44px;height:44px;border-radius:50%;background:#ffce61;color:#432a05;font:900 28px/42px system-ui;text-align:center;flex-shrink:0}#start .nieuwBtn small{color:#f1f3dc;font-size:12.5px}
+.terug{width:calc(100% - 12px);margin:2px 6px 8px;min-height:44px;border:0;border-radius:14px;background:#fffae9;font-weight:800;color:#5a4115}.gift.licht{background:#1f5139;color:#fff;border-color:#fff8df66}
+#start .foot{grid-template-columns:1fr 1fr!important}
+#vraag{width:min(86vw,350px);text-align:center;padding:22px}#vraag i{font-style:normal;font-size:46px;display:block;line-height:1.2}#vraag p{line-height:1.45;font-weight:600;margin:8px 0}#vraag button{width:100%;margin-top:9px}#vraag h2{overflow-wrap:anywhere}#vraag .rood{background:#b23c22;border-color:#8c2c17;box-shadow:0 2px #7a2411;color:#fff}
+#vraag input{width:100%;font:750 17px ui-rounded,system-ui;text-align:center;border:2px solid #d9c99c;border-radius:14px;background:#fff;color:#243e32;padding:11px;margin-top:8px;user-select:text;-webkit-user-select:text}
+#scene{position:fixed;inset:0;z-index:7;overflow:hidden;pointer-events:none;background:linear-gradient(#63b5e6,#bfe5f0 45%,#f3f3d6 60%);--a:#a8cf77;--b:#8fbf5c;--c:#74a945;--p:#ecd39a}
+#scene.fall{--a:#c9b765;--b:#b0a84f;--c:#8f9640}#scene.winter{background:linear-gradient(#7fb4d6,#d3e6ee 45%,#f5ecdd 60%);--a:#eef4f6;--b:#dfe9ea;--c:#c9dcd6;--p:#e4d3ae}#scene.spring{--a:#b5da85;--b:#98cb67;--c:#7cb64c}
+#scene.nacht{background:linear-gradient(#16284f,#3d5687 45%,#8d7f9c 60%)}#scene.nacht .land{filter:brightness(.62) saturate(.85)}#scene.nacht .wolk{opacity:.25}
+.zon{position:absolute;top:15%;right:11%;width:74px;height:74px;border-radius:50%;background:#ffe27a;box-shadow:0 0 0 14px #ffe27a40,0 0 60px 20px #ffe99a80}.nacht .zon{background:#f6f0d2;box-shadow:0 0 40px 6px #f6f0d255}
+.wolk{position:absolute;width:104px;height:30px;border-radius:30px;background:#fffffff0;animation:drijf 70s linear infinite}.wolk:before,.wolk:after{content:'';position:absolute;background:inherit;border-radius:50%}.wolk:before{width:46px;height:46px;left:18px;top:-22px}.wolk:after{width:34px;height:34px;left:54px;top:-14px}
+.w1{top:21%;animation-delay:-14s}.w2{top:30%;scale:.7;animation-duration:95s;animation-delay:-62s}.w3{top:12%;scale:.8;animation-duration:84s;animation-delay:-36s}@keyframes drijf{from{left:-130px}to{left:calc(100% + 30px)}}
+.land{position:absolute;bottom:0;left:50%;translate:-50% 0;width:100%;height:78%}.land svg{position:absolute;bottom:0;left:50%;margin-left:-50vw;width:100vw;height:100%}.h1{fill:var(--a)}.h2{fill:var(--b)}.h3{fill:var(--c)}.pad{fill:var(--p)}
+.land>img,.molen{position:absolute;filter:drop-shadow(0 3px 2px #2338264d)}.molen{right:3%;bottom:66%;width:23%}.molen img{display:block;width:100%}.molen .wiek{position:absolute;left:-40.8%;top:-17%;width:179%;animation:wiek 14s linear infinite}@keyframes wiek{to{rotate:360deg}}
+.gewas{transform-origin:50% 100%;animation:waai 3.6s ease-in-out infinite}.g2{animation-delay:-1.4s}@keyframes waai{50%{transform:rotate(2.5deg)}}
+.wiegt{transform-origin:50% 100%;animation:wieg 3.2s ease-in-out infinite}@keyframes wieg{50%{transform:scale(1.02,.97)}}.pikt{transform-origin:60% 95%;animation:pik 4s infinite}@keyframes pik{0%,60%,76%,100%{transform:none}66%,72%{transform:rotate(22deg)}69%{transform:rotate(14deg)}}
+.sneeuw i{position:absolute;top:-10px;width:7px;height:7px;border-radius:50%;background:#fff;animation:sneeuw 11s linear infinite}@keyframes sneeuw{to{transform:translate(30px,105vh)}}
+.sneeuw i:nth-child(1){left:0%;animation-delay:-0.0s;animation-duration:9s;scale:0.6}.sneeuw i:nth-child(2){left:37%;animation-delay:-2.7s;animation-duration:10s;scale:0.8}.sneeuw i:nth-child(3){left:74%;animation-delay:-5.4s;animation-duration:11s;scale:1.0}.sneeuw i:nth-child(4){left:11%;animation-delay:-8.1s;animation-duration:12s;scale:1.2}.sneeuw i:nth-child(5){left:48%;animation-delay:-10.8s;animation-duration:13s;scale:0.6}.sneeuw i:nth-child(6){left:85%;animation-delay:-2.5s;animation-duration:9s;scale:0.8}.sneeuw i:nth-child(7){left:22%;animation-delay:-5.2s;animation-duration:10s;scale:1.0}.sneeuw i:nth-child(8){left:59%;animation-delay:-7.9s;animation-duration:11s;scale:1.2}.sneeuw i:nth-child(9){left:96%;animation-delay:-10.6s;animation-duration:12s;scale:0.6}.sneeuw i:nth-child(10){left:33%;animation-delay:-2.3s;animation-duration:13s;scale:0.8}.sneeuw i:nth-child(11){left:70%;animation-delay:-5.0s;animation-duration:9s;scale:1.0}.sneeuw i:nth-child(12){left:7%;animation-delay:-7.7s;animation-duration:10s;scale:1.2}.sneeuw i:nth-child(13){left:44%;animation-delay:-10.4s;animation-duration:11s;scale:0.6}.sneeuw i:nth-child(14){left:81%;animation-delay:-2.1s;animation-duration:12s;scale:0.8}.sneeuw i:nth-child(15){left:18%;animation-delay:-4.8s;animation-duration:13s;scale:1.0}.sneeuw i:nth-child(16){left:55%;animation-delay:-7.5s;animation-duration:9s;scale:1.2}
+@media(orientation:landscape){.land{width:min(100%,82vh)}.land svg{height:92%}#start.titel h1{font-size:clamp(34px,6vw,60px)}}
+@media(orientation:landscape) and (max-height:520px){#start .menu{max-width:860px;flex-direction:row;align-items:center}#start .menu .knoppen{width:330px;flex-shrink:0}#start.titel h1{font-size:38px}#start.titel .logo{align-self:flex-start;margin-top:0}.land{left:34%;width:88vh}.land svg{left:0;margin-left:calc(44vh - 34vw)}}
+@media(min-width:860px){#start.plekken .wrap{max-width:460px;display:grid;columns:auto}#start.plekken .wrap>*{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){#scene *{animation-play-state:paused!important}}
 </style>
 </head>
 <body class="starting">
 <main>
 <canvas aria-label="Je boerderij"></canvas>
-<div id="loading">Je boerderij wordt klaargezet…</div>
-<header><div id="money"></div><div id="level" role="button" tabindex="0" aria-label="Naar het beginscherm" onclick="openStart()"></div><button id="home" aria-label="Terug naar je akkers">⌖</button><button onclick="help.showModal()" aria-label="Instellingen">⚙</button></header>
+<div id="loading"><b>Kip <em>&amp;</em> Koren</b><span>Je boerderij wordt klaargezet…</span></div>
+<header><div id="money"></div><div id="level" role="button" tabindex="0" aria-label="Naar je overzicht" onclick="openStart()"></div><button id="home" aria-label="Terug naar je akkers">⌖</button><button onclick="help.showModal()" aria-label="Instellingen">⚙</button></header>
 <button id="quest" onclick="questTap()" hidden></button>
 <button id="orders" onclick="hub(0)">Dorpsplein</button>
 <button id="snel" hidden></button><div id="wijs" hidden aria-hidden="true"><b>👆</b><span></span></div>
@@ -191,7 +225,7 @@ textarea{width:100%;border:1px solid #cdbf98;border-radius:12px;padding:10px;fon
 <div id="placing"><button id="jumpBtn" onclick="jumpBuild()">Ander gebied</button><button id="rotateBtn">Draai</button><button id="resetBtn" onclick="backHome()">Beginplek</button><button id="stopBuild" onclick="exitBuild()">Annuleer</button><button id="confirmBtn" onclick="confirmSite()">Plaats</button></div>
 <dialog id="panel"><nav><h2 id="titleBar"></h2><button aria-label="Sluiten" onclick="panel.close()">×</button></nav><div id="notice"></div><div id="list"></div></dialog>
 </main>
-<dialog id="help"><h2>Kip &amp; Koren</h2><small>Versie 1.9.2</small>
+<dialog id="help"><h2>Kip &amp; Koren</h2><small>Versie 1.10</small>
 <details open><summary>Beeld</summary>
 <label>Animaties<input type="checkbox" checked id="motion"></label>
 <label>Schaduwen<input type="checkbox" checked id="oShadow"></label>
@@ -205,8 +239,9 @@ textarea{width:100%;border:1px solid #cdbf98;border-radius:12px;padding:10px;fon
 <label>Avondverlichting<input id="glow" type="checkbox" checked></label>
 <label>Muziek<input id="musicOpt" type="checkbox"></label>
 <label>Geluidseffecten<input id="soundOpt" type="checkbox"></label><label>Omgevingsgeluid<input id="ambOpt" type="checkbox" checked></label></details>
-<details><summary>Spelvoortgang</summary><p>Je spel wordt automatisch op dit apparaat bewaard. Met een bestand of overzetcode neem je het mee naar een ander apparaat.</p><button id="reviewLots">Controleer of alles vrij staat</button><p id="lotInfo"></p><button onclick="help.close();openPanel('veilig');kopieHaal()">Bewaren, overzetten en kopieën</button><button onclick="export9()">Bewaar als bestand</button><button id="undoPrest" onclick="undoPrestige()">Laatste nieuwe begin terugdraaien</button><button onclick="importFile.click()">Open een bestand</button><input type="file" id="importFile" accept=".json,application/json" hidden></details>
+<details><summary>Spelvoortgang</summary><button onclick="help.close();openStart('plekken')">Boerderijen wisselen of verwijderen</button><p>Je spel wordt automatisch op dit apparaat bewaard. Met een bestand of overzetcode neem je het mee naar een ander apparaat.</p><button id="reviewLots">Controleer of alles vrij staat</button><p id="lotInfo"></p><button onclick="help.close();openPanel('veilig');kopieHaal()">Bewaren, overzetten en kopieën</button><button onclick="export9()">Bewaar als bestand</button><button id="undoPrest" onclick="undoPrestige()">Laatste nieuwe begin terugdraaien</button><button onclick="importFile.click()">Open een bestand</button><input type="file" id="importFile" accept=".json,application/json" hidden></details>
 <details><summary>Zo speel je</summary>
+<p><b>Meerdere boerderijen.</b> In het hoofdmenu kun je tot vier boerderijen naast elkaar bewaren. Onder Boerderijen wissel je, begin je een nieuwe of verwijder je er een.</p>
 <p><b>Kas en boomgaard.</b> Via Bouwen kun je een kas plaatsen. Kies een gewas en tik op de kas om een van de drie bedden in te zaaien. Drie aaneengesloten fruitbomen vormen een boomgaard en geven elk een extra vrucht.</p><p><b>Akkers.</b> Kies een gewas en tik op een lege akker. Tik op een groeiende akker om één keer water te geven: dat scheelt 20% wachttijd. Bij regen gaat dat vanzelf. Sleep over rijpe akkers om ze achter elkaar te oogsten, en over lege akkers om te zaaien.</p>
 <p><b>Snel werken.</b> Met Verzamel alles haal je in één tik dieren, producten, fruit en ploegen op, en met de tractor ook je akkers. Tik in een werkplaats op Herhaal om een recept steeds opnieuw te laten maken.</p>
 <p><b>Het dorp.</b> In het noorden wonen tien bewoners. Lever hun bestellingen en geef elke dag een cadeautje om hun verhaal te ontdekken. Elke week is er een keuring met een andere wedstrijd.</p>
@@ -217,11 +252,11 @@ textarea{width:100%;border:1px solid #cdbf98;border-radius:12px;padding:10px;fon
 <p><b>Uitbreiden.</b> Via Bouwen › Gebieden koop je nieuw land. Je hebt daar steeds een hoger niveau voor nodig. In elk gebied kun je bouwen en akkers aanleggen.</p>
 <p><b>Bos, mijn en haven.</b> Geef je ploeg eten mee, stuur ze op pad en laad de buit uit als ze terug zijn. Tik ook op bomen, rotsen en fuiken om zelf te verzamelen. Met planken, steen en ijzer breid je elk gebied uit tot niveau 5.</p>
 <p><b>Evenementen.</b> Het hele jaar door is er een evenement met eigen opdrachten, een winkel en unieke decoraties. Elke vier uur komt er een spoedopdracht bij en in het weekend geldt een bonus.</p>
-<p><b>Voortgang.</b> Tik op je niveau voor het beginscherm. Prestaties en verzamelingen geven punten en rangen. Met specialisatiepunten kies je je vak, en vanaf niveau 25 kun je opnieuw beginnen met blijvende bonussen.</p>
+<p><b>Voortgang.</b> Tik op je niveau voor je overzicht, met daaronder het hoofdmenu. Prestaties en verzamelingen geven punten en rangen. Met specialisatiepunten kies je je vak, en vanaf niveau 25 kun je opnieuw beginnen met blijvende bonussen.</p>
 <p><b>Kijken.</b> Sleep de kaart, zoom met twee vingers of het scrollwiel en tik op ⌖ om terug te keren. Alles groeit door als je weg bent.</p></details>
 <small id="status"></small>
 <button class="resume" onclick="help.close()">Verder spelen</button></dialog>
-<div id="start"></div><div id="nyBig" hidden aria-live="polite"></div><div id="toasts" aria-live="polite"></div>
+<div id="scene" aria-hidden="true"></div><div id="start"></div><dialog id="vraag"></dialog><div id="nyBig" hidden aria-live="polite"></div><div id="toasts" aria-live="polite"></div>
 <dialog id="intro"></dialog>
 <dialog id="buy"><h2>Extra akker</h2><p id="cost"></p><button id="yes" class="go">Kopen</button><button onclick="buy.close()">Annuleren</button></dialog>
 <script>
@@ -477,13 +512,20 @@ function normalise(o){
  if(o.curve!==2){let l=1;while(oldXp(l+1)<=o.xp)l++;o.xp=xpAt(l)+Math.floor((o.xp-oldXp(l))/(oldXp(l+1)-oldXp(l))*(xpAt(l+1)-xpAt(l)));o.curve=2} // zelfde niveau op de nieuwe curve
  return tidy19(tidy17(o))}
 let s
+/* Vier plekken. Plek 1 gebruikt de oude sleutel, zo blijft een bestaande boerderij gewoon staan. */
+const PLEKKEN=4,sleutel=n=>n===1?'kipKoren':'kipKoren_plek'+n
+let PLEK=1,leeg=true // leeg: op deze plek is nog niets begonnen, dus ook niets opslaan
+{const lees=n=>{try{return normalise(JSON.parse(localStorage.getItem(sleutel(n))))}catch{return null}}
+ try{const n=+localStorage.getItem('kipKoren_actief');if(Number.isInteger(n)&&n>0&&n<=PLEKKEN)PLEK=n}catch{}
+ if(!lees(PLEK)){let best=-1;for(let n=1;n<=PLEKKEN;n++){const o=lees(n);if(o&&(o.gespeeld||0)>best){best=o.gespeeld||0;PLEK=n}}}}
+const SLEUTEL=sleutel(PLEK)
 {let raw=null
- try{raw=localStorage.getItem('kipKoren')}catch{}
+ try{raw=localStorage.getItem(SLEUTEL)}catch{}
  try{s=raw?normalise(JSON.parse(raw)):null}catch{}
- if(raw&&(!s||s.old&&!JSON.parse(raw).v))try{localStorage.setItem('kipKoren_backup',raw)}catch{} // onleesbare opslag nooit stil overschrijven
- s??=normalise(fresh())}
+ if(raw&&(!s||s.old&&!JSON.parse(raw).v))try{localStorage.setItem(SLEUTEL+'_backup',raw)}catch{} // onleesbare opslag nooit stil overschrijven
+ leeg=!s;s??=normalise(fresh())}
 let bag=s.bag,herd=s.herd,choice=0,until=0,target,tab='',msg='',skipSave=false,sprites={}
-function save(){if(skipSave)return;try{localStorage.setItem('kipKoren',JSON.stringify(s))}catch{$('status').textContent='Opslaan lukt niet in deze browser. Bewaar je boerderij als bestand.';say('Opslaan lukt niet in deze browser')}}
+function save(){if(skipSave||leeg)return;s.gespeeld=Date.now();try{localStorage.setItem(SLEUTEL,JSON.stringify(s))}catch{$('status').textContent='Opslaan lukt niet in deze browser. Bewaar je boerderij als bestand.';say('Opslaan lukt niet in deze browser')}}
 
 /* ---------- basis ---------- */
 const lv=()=>levelOf(s.xp),owned=()=>s.plots.filter(a=>a!==false).length
@@ -1059,14 +1101,13 @@ function export9(){
  const laad=()=>{const a=document.createElement('a'),url=URL.createObjectURL(f);a.download=naam;a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare?.({files:[f]}))navigator.share({files:[f]}).catch(e=>{if(e.name!=='AbortError')laad()});else laad()
  if(panel.open&&tab==='veilig')fill()}
-function undoPrestige(){const raw=pref('kipKoren_voorPrestige',null);if(!raw||!normalise(JSON.parse(raw))){$('status').textContent='Er is geen eerder begin om terug te zetten.';return}if(!confirm('Je boerderij van voor het laatste nieuwe begin terugzetten? Je huidige voortgang wordt vervangen.'))return;localStorage.setItem('kipKoren',raw);localStorage.removeItem('kipKoren_voorPrestige');skipSave=true;location.reload()}
-$('undoPrest').hidden=!pref('kipKoren_voorPrestige',null)
+function undoPrestige(){const raw=pref(SLEUTEL+'_voorPrestige',null);if(!raw||!normalise(JSON.parse(raw))){$('status').textContent='Er is geen eerder begin om terug te zetten.';return}if(!confirm('Je boerderij van voor het laatste nieuwe begin terugzetten? Je huidige voortgang wordt vervangen.'))return;localStorage.setItem(SLEUTEL,raw);localStorage.removeItem(SLEUTEL+'_voorPrestige');skipSave=true;location.reload()}
+$('undoPrest').hidden=!pref(SLEUTEL+'_voorPrestige',null)
 $('importFile').onchange=async e=>{
  const f=e.target.files[0],out=$('status');e.target.value='';if(!f)return
  try{const o=JSON.parse(await f.text()),farm=normalise(o.farm||o);if(!farm||o.game&&o.game!=='KipEnKoren')throw 0
-  if(!confirm('Deze boerderij heeft '+farm.cash+' munten en '+farm.xp+' XP. Huidige voortgang vervangen?'))return
-  save();setPref('kipKoren_backup',JSON.stringify(s));localStorage.setItem('kipKoren',JSON.stringify(farm));skipSave=true;location.reload()}
- catch{out.textContent='Dit is geen geldig bestand van Kip & Koren.'}}
+  await ontvang(farm)}
+ catch{out.textContent='Dit is geen geldig bestand van Kip & Koren.';toast('Openen lukt niet','Dit is geen geldig bestand van Kip & Koren.')}}
 
 /* ---------- bonussen: vak, klavers, versterkingen, weekend en rang ---------- */
 const weekend=()=>[0,6].includes(new Date().getDay())?WEEKENDS[Math.floor((dayNo()+3)/7)%WEEKENDS.length]:null
@@ -1209,7 +1250,7 @@ function rebirth(){
  for(const k of KEEP)o[k]=s[k]
  o.prest={n:s.prest.n+1,k:s.prest.k+g,up:{...s.prest.up}};o.uniek={...s.uniek};if(!s.prest.n)o.uniek[29]=(o.uniek[29]||0)+1;else o.uniek[21]=(o.uniek[21]||0)+1
  o.cash+=500*(o.prest.up.geld||0);o.cap=40+40*(o.prest.up.schuur||0);if(o.prest.up.trekker)o.tractor=true
- try{save();localStorage.setItem('kipKoren_voorPrestige',JSON.stringify(s));localStorage.setItem('kipKoren',JSON.stringify(o))}catch{msg='Opslaan lukt niet, er is niets veranderd';fill();return}
+ try{save();localStorage.setItem(SLEUTEL+'_voorPrestige',JSON.stringify(s));localStorage.setItem(SLEUTEL,JSON.stringify(o))}catch{msg='Opslaan lukt niet, er is niets veranderd';fill();return}
  skipSave=true;location.reload()}
 function prestPage(){
  const ok=lv()>=PRESTLV,g=klaverGain()
@@ -1240,7 +1281,8 @@ function awayList(){ // wat er op de boerderij klaarstaat
  if(p)l.push(['🌾',p+(p>1?' akkers rijp':' akker rijp'),'closeStart()']);if(d)l.push(['🥚',d+(d>1?' dieren klaar':' dier klaar'),"closeStart();focusAnimal=-1;openPanel('animal')"]);if(m)l.push(['⚙️',m+(m>1?' producten klaar':' product klaar'),'closeStart();productionPanel()']);if(a)l.push(['🧭',a+(a>1?' ploegen terug':' ploeg terug'),`closeStart();openArea('${Object.keys(AREAS).find(areaReady)}')`]);if(b)l.push(['🍼','Nieuws bij de dieren',`closeStart();animalMenu9(${Object.keys(herd).find(petNews)})`]);if(f)l.push(['🍎',f+(f>1?' bomen vol fruit':' boom vol fruit'),'closeStart();workAt(90)']);if(o)l.push(['📦',o+(o>1?' bestellingen leverbaar':' bestelling leverbaar'),'closeStart();hub(0)'])
  return l}
 function drawStart(){
- const el=$('start');if(el.hidden)return;eventSync();rangSync()
+ const el=$('start');if(el.hidden)return;eventSync();rangSync();el.className=scherm;$('scene').hidden=scherm==='overzicht'
+ if(scherm!=='overzicht'){const top=el.scrollTop;el.innerHTML=scherm==='titel'?titelScherm():plekScherm();el.scrollTop=top;return}
  const N=eventNow(),l=lv(),a=s.xp-xpAt(l),n=xpAt(l+1)-xpAt(l),tok=eventTok(),q=TRACK[Math.min(11,s.event.stap)],nieuw=!st('Gezaaid')&&!st('Oogsten')&&!s.prest.n,aw=awayList(),b=bonus(),pts=achPoints(),coll=COLL.map(c=>c[3]()),have=coll.flat().filter(i=>i.have).length,tot=coll.flat().length,top=el.scrollTop
  const tile=(k,e,t,sub,dot)=>`<button onclick="openProg('${k}')" class="${dot?'alert':''}"><i>${e}</i><b>${t}</b><small>${sub}</small></button>`
  el.innerHTML=`<div class="wrap"><div class="logo">${pic(18,1)}<h1>Kip <em>&amp;</em> Koren</h1>${pic(27,1)}</div>
@@ -1248,16 +1290,85 @@ function drawStart(){
 <button class="play" onclick="closeStart()">${nieuw?'Begin je boerderij':'Verder spelen'}</button>
 ${b?`<button class="gift" onclick="startGift()">🎁 Dagbonus · ${b} munten</button>`:''}
 ${aw.length&&!nieuw?`<section><h2>Dit staat voor je klaar</h2><div class="chips">${aw.map(([e,t,f])=>`<button onclick="${f}">${e} ${t}</button>`).join('')}</div></section>`:''}
-${bewaarTip()?`<button class="gift" onclick="openPanel('veilig');kopieHaal()">💾 Bewaar je boerderij buiten je telefoon</button>`:''}${nieuw&&kopieLijst.length?`<button class="gift" onclick="openPanel('veilig')">💾 Er is een kopie gevonden · Niveau ${+kopieLijst[0].l||1}</button>`:''}
+${bewaarTip()?`<button class="gift" onclick="openPanel('veilig');kopieHaal()">💾 Bewaar je boerderij buiten je telefoon</button>`:''}
 ${!open19('event')?'':`<button class="evcard ${eventReady()?'alert':''}" style="--c:${N.E[10]}" onclick="openProg('event')">${uniPic(N.E[7])}<span><strong>${N.E[1]}</strong><span>${N.E[6]}</span><progress max="${q}" value="${Math.min(q,tok)}"></progress><small>${N.E[4]} ${tok}${s.event.stap<12?' van '+q:''} · nog ${long(N.end-Date.now())}</small></span></button>`}${nextDoor()?`<p class="straks">${nextDoor()[1]} ${nextDoor()[2]} gaat open op niveau ${nextDoor()[0]}</p>`:''}
 <section class="grid">${!open19('ach')?'':tile('ach','🏅','Prestaties',achOpen()?achOpen()+' op te halen':pts+' punten',achOpen())}${!open19('coll')?'':tile('coll','📖','Verzamelingen',Math.round(have/tot*100)+'% compleet',collOpen())}${!open19('spec')?'':tile('spec','🎓','Specialisaties',specLeft()+(specLeft()===1?' punt':' punten')+' vrij',specLeft()>0)}${!open19('dorp')?'':tile('dorp','🏘️','Dorpsprojecten',l>=DORPLV?Object.values(s.dorp).reduce((a,b)=>a+b,0)+' van 60 stappen':'Vanaf niveau '+DORPLV,0)}${!open19('prest')?'':tile('prest','☘️','Nieuw begin',l>=PRESTLV?klaverGain()+' klavers':'Vanaf niveau '+PRESTLV,l>=PRESTLV)}${!open19('bewoners')?'':`<button onclick="hub(7)" class="${vriendNieuws()?'alert':''}"><i>🏡</i><b>Bewoners</b><small>${people.reduce((v,n)=>v+hart(n),0)} harten</small></button>`}${!open19('keur')?'':`<button onclick="hub(8)"><i>🏆</i><b>Keuring</b><small>${s.keur?.in&&!s.keur.klaar?'Je doet mee':KEUR[s.keur?.c||0][0]}</small></button>`}</section>
 ${nieuw?'':`<section><h2>Jouw boerderij in cijfers</h2><div class="tiles">${statTiles()}</div><h2>Verdiend in 7 dagen</h2>${weekBars()}</section>`}
-<div class="foot"><button onclick="openProg('stat')">Statistieken</button><button onclick="openPanel('veilig');kopieHaal()">Bewaren</button><button onclick="help.showModal()">Instellingen</button></div></div>`
+<div class="foot"><button onclick="openProg('stat')">Statistieken</button><button onclick="openPanel('veilig');kopieHaal()">Bewaren</button><button onclick="help.showModal()">Instellingen</button><button onclick="openStart('titel')">Hoofdmenu</button></div></div>`
  el.scrollTop=top}
-function openStart(){if(!kopieLijst.length)kopieHaal();$('start').hidden=false;document.body.classList.add('starting');drawStart();$('start').scrollTop=0}
-function closeStart(){$('start').hidden=true;document.body.classList.remove('starting');startSong()}
+function openStart(v='overzicht'){scherm=leeg&&v==='overzicht'?'titel':v;if(!kopieAlle.length)kopieHaal();$('start').hidden=false;document.body.classList.add('starting');drawStart();$('start').scrollTop=0}
+function closeStart(){if(leeg){leeg=false;save()}$('start').hidden=$('scene').hidden=true;document.body.classList.remove('starting');startSong()}
 function startGift(){loginGift();msg='';drawStart()}
-function nameFarm(){const v=prompt('Hoe heet je boerderij?',s.naam);if(v===null)return;s.naam=v.replace(/[^\p{L}\p{N} .'-]/gu,'').trim().slice(0,24);save();drawStart()}
+async function nameFarm(){const v=await vraag({e:'🏡',t:'Hoe heet je boerderij?',ok:'Opslaan',naam:s.naam||''});if(v===null)return;s.naam=v;save();drawStart()}
+
+/* ---------- hoofdmenu en boerderijen (savefiles) ---------- */
+let scherm='titel'
+const veilig=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const maakNaam=v=>v.replace(/’/g,"'").replace(/[^\p{L}\p{N} .'-]/gu,'').trim().slice(0,24)
+// eigen venster in plaats van prompt en confirm; geeft null bij annuleren, anders de naam of true
+function vraag({e,t,p='',ok,naam,rood}){return new Promise(klaar=>{const d=$('vraag');if(d.open){klaar(null);return}
+ d.innerHTML=`<i>${e}</i><h2>${veilig(t)}</h2>${p?`<p>${veilig(p)}</p>`:''}${naam!==undefined?`<input id="vraagNaam" maxlength="24" autocomplete="off" enterkeyhint="done" aria-label="Naam van je boerderij" placeholder="Bijvoorbeeld De Zonnehoeve" value="${veilig(naam)}">`:''}<button class="${rood?'rood':'go'}" id="vraagJa">${veilig(ok)}</button><button id="vraagNee">Annuleren</button>`
+ let uit=null;const ja=()=>{uit=naam!==undefined?maakNaam($('vraagNaam').value):true;d.close()}
+ $('vraagJa').onclick=ja;$('vraagNee').onclick=()=>d.close();if(naam!==undefined)$('vraagNaam').onkeydown=k=>{if(k.key==='Enter'){k.preventDefault();ja()}}
+ d.onclose=()=>klaar(uit);d.showModal()})}
+function plekInfo(n){ // null: vrije plek
+ if(n===PLEK)return leeg?null:s
+ let raw=null;try{raw=localStorage.getItem(sleutel(n))}catch{}if(!raw)return null
+ try{return normalise(JSON.parse(raw))||{stuk:1}}catch{return {stuk:1}}}
+const plekNrs=[...Array(PLEKKEN)].map((_,i)=>i+1),gevuld=()=>plekNrs.filter(plekInfo),vrijePlek=()=>leeg?PLEK:plekNrs.find(n=>!plekInfo(n))||0
+const boerNaam=(o,n)=>veilig(o.naam||'Boerderij '+n)
+function wanneer(t){if(!t)return '';const d=new Date(t),nu=new Date(),g=new Date(nu-864e5),k=d.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'});return d.toDateString()===nu.toDateString()?'Vandaag '+k:d.toDateString()===g.toDateString()?'Gisteren '+k:d.toLocaleDateString('nl-NL',{day:'numeric',month:'long',...(d.getFullYear()===nu.getFullYear()?{}:{year:'numeric'})})}
+// opnieuw laden is nodig, want het hele spel draait om één boerderij; doel is het scherm daarna
+function herlaad(doel){skipSave=true;try{sessionStorage.setItem('kkNaar',doel)}catch{}location.reload()}
+function naarScherm(){let v=null;try{v=sessionStorage.getItem('kkNaar');sessionStorage.removeItem('kkNaar')}catch{}if(v==='spel'&&!leeg)closeStart();else openStart(v==='plekken'?v:'titel')}
+function schrijf(k,v){try{localStorage.setItem(k,v);return true}catch{toast('Opslaan lukt niet','Er is te weinig ruimte, of je browser staat opslaan niet toe.');return false}}
+function speelPlek(n){if(n===PLEK){closeStart();return}save();if(schrijf('kipKoren_actief',n))herlaad('spel')}
+async function nieuwSpel(n=vrijePlek()){
+ if(!n){openStart('plekken');toast('Alle plekken zijn bezet','Verwijder eerst een boerderij om opnieuw te beginnen.');return}
+ const v=await vraag({e:'🌱',t:'Nieuwe boerderij',p:'Hoe gaat je boerderij heten? Je kunt de naam later nog veranderen.',ok:'Beginnen',naam:''});if(v===null)return
+ if(n===PLEK){s.naam=v;setPref('kipKoren_actief',n);closeStart();return}
+ const o=normalise(fresh());o.naam=v;save();if(schrijf(sleutel(n),JSON.stringify(o))&&schrijf('kipKoren_actief',n))herlaad('spel')}
+async function wisPlek(n){
+ const o=plekInfo(n);if(!o)return
+ if(!await vraag({e:'🗑️',t:(o.stuk?'Deze boerderij':o.naam||'Boerderij '+n)+' verwijderen?',p:o.stuk?'Deze boerderij is beschadigd en kan niet meer worden geopend.':`Niveau ${levelOf(o.xp)} met ${nl(o.cash)} munten. De plek komt vrij voor een nieuwe boerderij. Alleen de laatst verwijderde boerderij kun je nog terugzetten.`,ok:'Verwijderen',rood:1}))return
+ const k=sleutel(n),actief=n===PLEK,raw=o.stuk?null:JSON.stringify(o)
+ try{for(const x of ['','_backup','_voorPrestige'])localStorage.removeItem(k+x)}catch{}
+ if(raw)setPref('kipKoren_weg',raw)
+ if(actief)skipSave=true
+ try{await Promise.race([wisKopie(n),new Promise(r=>setTimeout(r,1500))])}catch{}
+ if(actief)herlaad('plekken');else{await kopieHaal();drawStart()}}
+function zetOp(n,raw){if(!schrijf(sleutel(n),raw))return false;if(n===PLEK)herlaad('plekken');else drawStart();return true}
+const verwijderd=()=>{try{const raw=localStorage.getItem('kipKoren_weg');return raw?normalise(JSON.parse(raw)):null}catch{return null}}
+function haalWeg(){const o=verwijderd(),n=vrijePlek();if(!o||!n)return;if(schrijf(sleutel(n),JSON.stringify(o))){try{localStorage.removeItem('kipKoren_weg')}catch{}if(n===PLEK)herlaad('plekken');else drawStart()}}
+function haalKopie(n){const k=kopieAlle.find(k=>kopiePlek(k)===n);let o;try{o=normalise(JSON.parse(k.raw))}catch{}if(!o){toast('Terughalen lukt niet','Deze kopie is beschadigd.');return}zetOp(n,JSON.stringify(o))}
+async function ontvang(o){ // uit een bestand of code: liefst op een vrije plek
+ const n=vrijePlek(),wat=`Niveau ${levelOf(o.xp)} met ${nl(o.cash)} munten. `
+ if(!await vraag({e:'📂',t:(o.naam||'Boerderij')+' openen?',p:wat+(n?(leeg?'':'Hij komt op een vrije plek. Je huidige boerderij blijft bewaard.'):'Alle plekken zijn bezet, dus je huidige boerderij wordt vervangen.'),ok:n?'Openen':'Vervangen',rood:!n}))return
+ save();if(!n)setPref(SLEUTEL+'_backup',JSON.stringify(s));const d=n||PLEK;if(schrijf(sleutel(d),JSON.stringify(o))&&schrijf('kipKoren_actief',d))herlaad('spel')}
+const logo=()=>`<div class="logo">${pic(18,1)}<h1>Kip <em>&amp;</em> Koren</h1>${pic(27,1)}</div>`
+function titelScherm(){
+ const b=leeg?0:bonus(),iets=!leeg&&(eventReady()||open19('ach')&&achOpen()>0||open19('coll')&&collOpen()>0||awayList().length>0),redden=kopieAlle.length||verwijderd()
+ return `<div class="menu">${logo()}<div class="knoppen">
+${leeg?`<button class="play" onclick="nieuwSpel()">Nieuwe boerderij</button>${redden?`<button class="gift" onclick="openStart('plekken')">💾 Eerdere boerderij terughalen</button>`:''}`
+:`<button class="play" onclick="closeStart()">Verder spelen<small>${boerNaam(s,PLEK)} · Niveau ${lv()}</small></button>${b?`<button class="gift" onclick="startGift()">🎁 Dagbonus · ${b} munten</button>`:''}${bewaarTip()?`<button class="gift" onclick="openPanel('veilig');kopieHaal()">💾 Bewaar ook buiten je telefoon</button>`:''}
+`}
+<div class="duo ${leeg?'':'vier'}">${leeg?`<button onclick="importFile.click()"><i>📂</i>Bestand openen</button>`:`<button onclick="openStart('plekken')"><i>🏡</i>Boerderijen</button><button onclick="nieuwSpel()"><i>🌱</i>Nieuw spel</button><button class="${iets?'alert':''}" onclick="openStart()"><i>📋</i>Overzicht</button>`}<button onclick="help.showModal()"><i>⚙️</i>Instellingen</button></div></div></div>`}
+function plekScherm(){
+ const weg=verwijderd(),vrij=vrijePlek()
+ return `<div class="wrap"><div class="kop"><button aria-label="Terug naar het hoofdmenu" onclick="openStart('titel')">‹</button><h1>Boerderijen</h1></div>
+${plekNrs.map(n=>{const o=plekInfo(n),k=!o&&kopieAlle.find(k=>kopiePlek(k)===n)
+ if(!o)return `<section class="plek vrij"><button class="nieuwBtn" onclick="nieuwSpel(${n})"><span>+</span><div><b>Nieuwe boerderij</b><small>Plek ${n} is vrij</small></div></button>${k?`<button class="terug" onclick="haalKopie(${n})">💾 Kopie van niveau ${+k.l||1} terughalen</button>`:''}</section>`
+ const wis=`<button class="wis" aria-label="Verwijder ${o.stuk?'deze boerderij':boerNaam(o,n)}" onclick="wisPlek(${n})"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></button>`
+ if(o.stuk)return `<section class="plek"><div class="who"><span class="lvl"><b>?</b></span><div><b class="pn">Beschadigde boerderij</b><small>Deze kan niet worden geopend.</small></div>${wis}</div></section>`
+ return `<section class="plek ${n===PLEK?'nu':''}"><div class="who"><span class="lvl"><b>${levelOf(o.xp)}</b><small>niveau</small></span><div><b class="pn">${boerNaam(o,n)}</b><small>🪙 ${nl(o.cash)} · ${o.plots.filter(a=>a!==false).length} akkers</small><small>${n===PLEK?'Nu geopend':wanneer(o.gespeeld)}</small></div>${wis}</div><button class="speel" onclick="speelPlek(${n})">${n===PLEK?'Verder spelen':'Speel deze boerderij'}</button></section>`}).join('')}
+${weg&&vrij?`<button class="gift" onclick="haalWeg()">↩ Zet ${veilig(weg.naam||'verwijderde boerderij')} terug · Niveau ${levelOf(weg.xp)}</button>`:''}
+<button class="gift licht" onclick="importFile.click()">📂 Boerderij uit bestand openen</button></div>`}
+// het decor achter het hoofdmenu, met de eigen tekeningen van het spel; past bij seizoen, tijd en evenement
+function maakDecor(){
+ const S=season(),u=new Date().getHours(),nacht=u<7||u>=20,E=eventNow(),boom={winter:14,spring:12,summer:10,fall:13}[S],p=(id,x,y,w,c='')=>`<img alt="" class="${c}" src="${sprites[id]||''}" style="left:${x}%;bottom:${y}%;width:${w}%">`
+ const el=$('scene');el.className=S+(nacht?' nacht':'')
+ el.innerHTML=`<div class="zon"></div><div class="wolk w1"></div><div class="wolk w2"></div><div class="wolk w3"></div><div class="land"><svg viewBox="0 0 400 400" preserveAspectRatio="none"><path class="h1" d="M0 95Q90 20 200 75T400 45V400H0z"/><path class="h2" d="M0 150Q120 85 235 135T400 110V400H0z"/><path class="pad" d="M250 160Q215 185 190 215T120 400H270Q235 260 275 162z"/><path class="h3" d="M0 262Q110 215 215 250T400 235V400H0z"/></svg>
+${p(11,3,80,9)}${p(11,11,82,8)}${p(11,88,82,9)}${p(boom,-8,62,32)}<div class="molen"><img alt="" src="${sprites.mill}"><img alt="" class="wiek" src="${sprites.rotor}"></div>${p(0,24,59,42)}${p(44,64,57,14)}${p(27,-3,42,19,'gewas')}${p(27,9,40,19,'gewas g2')}${p(27,21,42,19,'gewas')}${p(41,45,41,12,'loopt')}${p(19,62,41,24,'wiegt')}${E&&sprites[E.E[7]>16?'':UNIEK[E.E[7]][1]]?p(UNIEK[E.E[7]][1],85,49,14):''}${p(18,56,36.5,11,'pikt')}${p(40,84,38,12)}${p(36,31,36.5,12,'wiegt')}</div>${S==='winter'?'<div class="sneeuw">'+'<i></i>'.repeat(16)+'</div>':''}`}
 let beat=Date.now(),achFirst=true
 function progSync(){
  const now=Date.now(),d=(now-beat)/1000;beat=now;if(!document.hidden&&d>0&&d<5)stat('Speeltijd',d)
@@ -1396,20 +1507,21 @@ function keurPagina(){
 
 /* ---------- veilig bewaren ---------- */
 const kluis=(mode,f)=>new Promise((ok,no)=>{const r=indexedDB.open('kipKoren',1);r.onupgradeneeded=()=>r.result.createObjectStore('kopie');r.onerror=()=>no(r.error);r.onsuccess=()=>{const t=r.result.transaction('kopie',mode),q=f(t.objectStore('kopie'));t.oncomplete=()=>{r.result.close();ok(q?.result)};t.onerror=()=>{r.result.close();no(t.error)}}})
-let kopieT=0,kopieLijst=[]
-async function kopieSync(){if(skipSave||Date.now()-kopieT<5*60000||!st('Oogsten'))return;kopieT=Date.now();try{const raw=JSON.stringify(s),k={t:Date.now(),l:lv(),g:s.cash,raw},d=dayNo();await kluis('readwrite',o=>{o.put(k,'dag'+d);for(let i=8;i<40;i++)o.delete('dag'+(d-i));return null})}catch{}}
-async function kopieHaal(){try{kopieLijst=(await kluis('readonly',o=>o.getAll())||[]).filter(k=>k&&typeof k.raw==='string').sort((a,b)=>b.t-a.t)}catch{kopieLijst=[]}if(tab==='veilig'&&panel.open)fill();if(!$('start').hidden)drawStart()}
+let kopieT=0,kopieLijst=[],kopieAlle=[]
+const dagSleutel=n=>n===1?'dag':'plek'+n+'dag',kopiePlek=k=>k.p||1,wisKopie=n=>kluis('readwrite',o=>{const d=dayNo();for(let i=-1;i<60;i++)o.delete(dagSleutel(n)+(d-i));return null})
+async function kopieSync(){if(skipSave||leeg||Date.now()-kopieT<5*60000||!st('Oogsten'))return;kopieT=Date.now();try{const raw=JSON.stringify(s),k={t:Date.now(),l:lv(),g:s.cash,p:PLEK,raw},d=dayNo();await kluis('readwrite',o=>{o.put(k,dagSleutel(PLEK)+d);for(let i=8;i<40;i++)o.delete(dagSleutel(PLEK)+(d-i));return null})}catch{}}
+async function kopieHaal(){try{kopieAlle=(await kluis('readonly',o=>o.getAll())||[]).filter(k=>k&&typeof k.raw==='string').sort((a,b)=>b.t-a.t)}catch{kopieAlle=[]}kopieLijst=kopieAlle.filter(k=>kopiePlek(k)===PLEK);if(tab==='veilig'&&panel.open)fill();if(!$('start').hidden)drawStart()}
 function zetTerug(raw,vraag){let o;try{o=normalise(JSON.parse(raw).farm||JSON.parse(raw))}catch{}if(!o){msg='Deze gegevens zijn niet geldig';fill();return}
  if(!confirm(vraag||'Boerderij van niveau '+levelOf(o.xp)+' met '+o.cash+' munten terugzetten? Je huidige voortgang wordt vervangen.'))return
- save();setPref('kipKoren_backup',JSON.stringify(s));localStorage.setItem('kipKoren',JSON.stringify(o));skipSave=true;location.reload()}
+ save();setPref(SLEUTEL+'_backup',JSON.stringify(s));localStorage.setItem(SLEUTEL,JSON.stringify(o));skipSave=true;location.reload()}
 const b64=u=>{let t='';for(let i=0;i<u.length;i+=8192)t+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(t)},ub64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0))
 const stroom=async(u,S)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(S)).arrayBuffer())
 async function maakCode(){const u=new TextEncoder().encode(JSON.stringify(s));if(window.CompressionStream)try{return 'KK1-'+b64(await stroom(u,new CompressionStream('deflate')))}catch{}return 'KK0-'+b64(u)}
 async function leesCode(t){t=t.replace(/\s/g,'');const u=ub64(t.slice(4));if(u.length>4e6)throw 0;if(t.startsWith('KK1-')){const d=await stroom(u,new DecompressionStream('deflate'));if(d.length>4e6)throw 0;return new TextDecoder().decode(d)}if(t.startsWith('KK0-'))return new TextDecoder().decode(u);throw 0}
 async function codeKopie(){const t=await maakCode();$('codeUit').value=t;s.expo=Date.now();save();try{await navigator.clipboard.writeText(t);notice.textContent='Code gekopieerd · Plak hem in een notitie of op je andere apparaat'}catch{$('codeUit').select();notice.textContent='Houd de code ingedrukt en kies Kopieer'}}
-async function codeIn(){try{zetTerug(await leesCode($('codeUit').value))}catch{notice.textContent='Deze code klopt niet. Plak hem helemaal, vanaf KK.'}}
+async function codeIn(){try{const o=JSON.parse(await leesCode($('codeUit').value)),f=normalise(o.farm||o);if(!f)throw 0;await ontvang(f)}catch{notice.textContent='Deze code klopt niet. Plak hem helemaal, vanaf KK.'}}
 const appleWeb=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)&&!navigator.standalone
-const veiligPagina=()=>`${appleWeb()?'<div class="run"><strong>Zet het spel op je beginscherm</strong>Tik in Safari op Deel en kies Zet op beginscherm. Een los tabblad kan door je iPhone worden opgeruimd als je een tijd niet speelt. Neem eerst een overzetcode mee, want de app op je beginscherm begint met een lege boerderij.</div>':''}<h3>Bestand</h3><p>Bewaar het bestand buiten het spel, bijvoorbeeld in Bestanden of in een mail aan jezelf.${s.expo?' Laatste keer: '+new Date(s.expo).toLocaleDateString('nl-NL',{day:'numeric',month:'long'})+'.':''}</p><button class="go wide" onclick="export9()">Bewaar als bestand</button><button class="wide" onclick="importFile.click()">Open een bestand</button><h3>Overzetcode</h3><p>Zo neem je je boerderij mee naar een ander apparaat. Plak een code in het vak om hem te openen.</p><textarea id="codeUit" rows="3" placeholder="KK1-…" aria-label="Overzetcode" spellcheck="false" autocapitalize="off"></textarea><button class="go wide" onclick="codeKopie()">Maak en kopieer mijn code</button><button class="wide" onclick="codeIn()">Open de code in het vak</button><h3>Automatische kopieën</h3><p>Het spel bewaart op dit apparaat van de laatste week elke dag een kopie.</p>${kopieLijst.map((k,i)=>`<article><div>${new Date(k.t).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}<small>Niveau ${+k.l||1} · 🪙 ${nl(+k.g||0)}</small></div><button onclick="zetTerug(kopieLijst[${i}].raw)">Terugzetten</button></article>`).join('')||'<p>Nog geen kopieën.</p>'}`
+const veiligPagina=()=>`${appleWeb()?'<div class="run"><strong>Zet het spel op je beginscherm</strong>Tik in Safari op Deel en kies Zet op beginscherm. Een los tabblad kan door je iPhone worden opgeruimd als je een tijd niet speelt. Neem eerst een overzetcode mee, want de app op je beginscherm begint met een lege boerderij.</div>':''}<h3>Bestand</h3><p>Bewaar het bestand buiten het spel, bijvoorbeeld in Bestanden of in een mail aan jezelf.${s.expo?' Laatste keer: '+new Date(s.expo).toLocaleDateString('nl-NL',{day:'numeric',month:'long'})+'.':''}</p><button class="go wide" onclick="export9()">Bewaar als bestand</button><button class="wide" onclick="importFile.click()">Open een bestand</button><h3>Overzetcode</h3><p>Zo neem je je boerderij mee naar een ander apparaat. Plak een code in het vak om hem te openen.</p><textarea id="codeUit" rows="3" placeholder="KK1-…" aria-label="Overzetcode" spellcheck="false" autocapitalize="off"></textarea><button class="go wide" onclick="codeKopie()">Maak en kopieer mijn code</button><button class="wide" onclick="codeIn()">Open de code in het vak</button><h3>Automatische kopieën</h3><p>Het spel bewaart op dit apparaat van de laatste week elke dag een kopie van deze boerderij.</p>${kopieLijst.map((k,i)=>`<article><div>${new Date(k.t).toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}<small>Niveau ${+k.l||1} · 🪙 ${nl(+k.g||0)}</small></div><button onclick="zetTerug(kopieLijst[${i}].raw)">Terugzetten</button></article>`).join('')||'<p>Nog geen kopieën.</p>'}`
 const bewaarTip=()=>topLv()>=4&&Date.now()-Math.max(s.expo,s.since+3*864e5)>7*864e5
 /* ---------- klok ---------- */
 function tick(){
@@ -2234,7 +2346,7 @@ document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'
 function resize(){w=innerWidth;h=innerHeight;dpr=min(devicePixelRatio||1,opt.hires.checked?2:1);cv.width=round(w*dpr);cv.height=round(h*dpr);base=min(w/9.6,h/12.4);S=base*zoom;stale();need=true}
 addEventListener('resize',resize)
 function frame(t){
- requestAnimationFrame(frame);if(document.hidden)return
+ requestAnimationFrame(frame);if(document.hidden||!$('scene').hidden)return
  const moveCam=cam||abs(vel[0])+abs(vel[1])>.02,busy=need||moveCam||rockets.length||performance.now()<fwUntil||fx.length||pt.size,covering=panel.open||help.open
  if(!busy&&(!opt.motion.checked||t-last<(covering?200:32)))return;if(t-last<14)return
  const dt=min(.1,(t-last)/1000);last=t;need=false
@@ -2250,7 +2362,7 @@ Object.assign(sprites,SRC);buildSoil()
 Promise.all(Object.entries(SRC).map(async([id,src])=>{
  const im=new Image();im.src=src;await im.decode();let prev=im;const l=[]
  for(const f of [1,.5,.25]){const e=document.createElement('canvas');e.width=max(1,ceil(im.width*f));e.height=max(1,ceil(im.height*f));const k=e.getContext('2d');k.imageSmoothingQuality='high';k.drawImage(prev,0,0,e.width,e.height);l.push(e);prev=e}
- img[id]=l})).then(()=>{ready=true;$('loading').remove();select(0);tick();draw();openStart();if(conflicts().length)say('Een gebouw staat niet vrij · Zie Instellingen › Spelvoortgang');requestAnimationFrame(frame)
+ img[id]=l})).then(()=>{ready=true;$('loading').remove();select(0);tick();draw();maakDecor();naarScherm();if(conflicts().length)say('Een gebouw staat niet vrij · Zie Instellingen › Spelvoortgang');requestAnimationFrame(frame)
 }).catch(e=>{$('loading').textContent='Laden lukt niet. Vernieuw de pagina.';console.error(e)})
 })()
 /* ---------- geluid: alles wordt ter plekke gemaakt, geen bestanden ---------- */
